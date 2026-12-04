@@ -1,6 +1,6 @@
 
 
-<h1 align="center">Hey there, I'm Kixz! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" /></h1>
+<h1 align="center">Hey there, I'm Kissi! <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" /></h1>
 
 <p align="center">
   <em>Fullstack Developer | AI Enthusiast | Tech Explorer</em>
