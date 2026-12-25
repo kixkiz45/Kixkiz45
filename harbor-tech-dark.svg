@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362">
+<title>Explore my portfolio</title>
+<defs>
+<clipPath id="frame"><rect width="1000" height="362" rx="16"/></clipPath>
+<linearGradient id="sky"><stop offset=".61" stop-color="#161b22"/><stop offset=".83" stop-color="#ff9b63"/><stop offset="1" stop-color="#ee6852"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff8ba"/><stop offset="1" stop-color="#ffb542"/></linearGradient>
+</defs>
+<style>
+@keyframes drift {to {transform:translateX(-55px)}}
+@keyframes sail {to {transform:translate(-8px,4px) rotate(-2deg)}}
+@media(prefers-reduced-motion:no-preference){
+.wave {animation:drift 5s ease-in-out infinite alternate}
+.front {animation-duration:3.6s;animation-direction:alternate-reverse}
+.boat {transform-origin:738px 99px;animation:sail 3s ease-in-out infinite alternate}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1000" height="362" fill="url(#sky)"/>
+<g transform="translate(121 107) scale(1.015 1.66)"><circle cx="671" cy="85" r="72" transform="translate(0 33) scale(1 .612)" fill="url(#sun)"/>
+<path d="M480 122L590 79 620 83 665 99 744 90 826 54 865 57 920 26V155H480" fill="#ac5061" opacity=".48"/>
+<path d="M470 137Q545 87 630 100T800 86L905 66V160H470" fill="#4864a2"/>
+<g class="wave"><path d="M480 153Q571 94 701 111T980 86V163H480" fill="#448ad8"/></g>
+<g class="boat">
+<path d="M705 100H774L762 110H717Z" fill="#102e63"/>
+<path d="M741 31V96H706Q732 66 741 31" fill="#fff"/>
+<path d="M746 43V96H771Z" fill="#ffe0b6"/>
+</g>
+<path class="wave front" d="M442 157Q585 97 710 113T973 91V168H442" fill="#2358be"/>
+<path class="wave" d="M535 149Q624 115 743 135T970 111" stroke="#9bd6fc" fill="none" stroke-width="2"/>
+<path d="M557 47q9 -4 15 2q5 -9 14 -9M590 31q6 -2 10 2q3 -6 10 -6" stroke="#f0f6fc" stroke-width="2" fill="none"/>
+</g><g font-family="Avenir Next, Segoe UI, system-ui, sans-serif">
+<text x="37" y="45" font-size="17" font-weight="600" letter-spacing="2" fill="#98caff">FULL-STACK ENGINEERING  /  APPLIED AI</text>
+<text x="34" y="106" font-size="48" textLength="425" lengthAdjust="spacingAndGlyphs" letter-spacing="-1.5" font-weight="500" fill="#f4f7fc">Explore my portfolio</text>
+<path d="M490 101l26-26m-24 0h24v24" stroke="#98caff" stroke-width="3" fill="none"/>
+<text x="37" y="146" font-size="23" fill="#cbd6e6">Selected projects and live demos</text>
+<path d="M37 171H610" stroke="#374354" stroke-width="1.5"/>
+<text x="37" y="208" font-weight="600" font-size="21" fill="#f4f7fc">Frontend</text><text x="166" y="208" fill="#cbd6e6" font-size="20">React, TypeScript, JavaScript</text>
+<text x="37" y="248" font-weight="600" font-size="21" fill="#f4f7fc">Backend</text><text x="166" y="248" fill="#cbd6e6" font-size="20" textLength="427" lengthAdjust="spacingAndGlyphs">Java, Spring Boot, Python, Node.js, PostgreSQL</text>
+<text x="37" y="288" font-weight="600" font-size="21" fill="#f4f7fc">Applied AI</text><text x="166" y="288" fill="#cbd6e6" font-size="20" textLength="438" lengthAdjust="spacingAndGlyphs">LLM evaluation, fine-tuning, multi-agent systems</text>
+<text x="37" y="328" font-weight="600" font-size="21" fill="#f4f7fc">Testing</text><text x="166" y="328" fill="#cbd6e6" font-size="20" textLength="343" lengthAdjust="spacingAndGlyphs">JUnit, Playwright, regression testing</text>
+</g></g></svg>
