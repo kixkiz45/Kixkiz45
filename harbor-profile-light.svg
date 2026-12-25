@@ -30,8 +30,8 @@
 <path d="M557 47q9 -4 15 2q5 -9 14 -9M590 31q6 -2 10 2q3 -6 10 -6" stroke="#1f2328" stroke-width="2" fill="none"/>
 </g><g font-family="Avenir Next, Segoe UI, system-ui, sans-serif">
 <text x="0" y="30" font-size="15" font-weight="600" letter-spacing="2" fill="#205594">FULL-STACK ENGINEERING  /  APPLIED AI</text>
-<text x="0" y="75" font-size="24" font-weight="600" fill="#0969da" textLength="198" lengthAdjust="spacingAndGlyphs">View my portfolio</text>
-<path d="M0 81H198 M212 67H233 M225 59L233 67 225 75" fill="none" stroke="#0969da" stroke-width="1.7"/>
+<text x="0" y="75" font-size="24" font-weight="600" fill="#ba4800" textLength="198" lengthAdjust="spacingAndGlyphs">View my portfolio</text>
+<path d="M0 81H198 M212 67H233 M225 59L233 67 225 75" fill="none" stroke="#ba4800" stroke-width="1.7"/>
 <text x="0" y="111" font-size="19" fill="#324760">Selected projects and live demos</text>
 <path d="M0 128H565" stroke="#cbd6e2" stroke-width="1.5"/>
 <text x="0" y="168" font-weight="600" font-size="19" fill="#112641">Frontend</text><text x="122" y="168" fill="#324760" font-size="19">React, TypeScript, JavaScript</text>
