@@ -1,4 +1,4 @@
-# Hi, I’m Kiss
+# Hi, I’m Kissi
 
 I’m a software engineer specializing in **full-stack development** and **applied AI**. I build web applications, fine-tune large language models (LLMs), and design multi-agent systems.
 
