@@ -1,15 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136">
 <title>Explore my portfolio at kixkiz45.github.io</title>
 <defs>
-<linearGradient id="wave"><stop stop-color="#71f5ce" stop-opacity="0"/><stop offset=".45" stop-color="#71f5ce"/><stop offset=".8" stop-color="#f3c478"/><stop offset="1" stop-color="#f3c478" stop-opacity="0"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#1246be" stop-opacity=".75"/><stop offset=".32" stop-color="#1246be"/><stop offset=".56" stop-color="#4186eb"/><stop offset=".7" stop-color="#f5b446"/><stop offset=".85" stop-color="#ec7836"/><stop offset="1" stop-color="#ec7836" stop-opacity=".75"/></linearGradient>
 <clipPath id="edge"><rect width="900" height="136" rx="18"/></clipPath>
 </defs>
-<rect width="900" height="136" rx="18" fill="#0b191d"/>
-<g clip-path="url(#edge)" fill="none" opacity=".78"><path d="M410 180 C600 -170 656 295 850 -50" stroke="url(#wave)"/><path d="M410 184 C600 -156 656 282 850 -46" stroke="url(#wave)"/><path d="M410 188 C600 -142 656 269 850 -42" stroke="url(#wave)"/><path d="M410 192 C600 -128 656 256 850 -38" stroke="url(#wave)"/><path d="M410 196 C600 -114 656 243 850 -34" stroke="url(#wave)"/><path d="M410 200 C600 -100 656 230 850 -30" stroke="url(#wave)"/><path d="M410 204 C600 -86 656 217 850 -26" stroke="url(#wave)"/><path d="M410 208 C600 -72 656 204 850 -22" stroke="url(#wave)"/><path d="M410 212 C600 -58 656 191 850 -18" stroke="url(#wave)"/><path d="M410 216 C600 -44 656 178 850 -14" stroke="url(#wave)"/><path d="M410 220 C600 -30 656 165 850 -10" stroke="url(#wave)"/><path d="M410 224 C600 -16 656 152 850 -6" stroke="url(#wave)"/><path d="M410 228 C600 -2 656 139 850 -2" stroke="url(#wave)"/><path d="M410 232 C600 12 656 126 850 2" stroke="url(#wave)"/><path d="M410 236 C600 26 656 113 850 6" stroke="url(#wave)"/><path d="M410 240 C600 40 656 100 850 10" stroke="url(#wave)"/></g>
+<rect x=".5" y=".5" width="899" height="135" stroke="#d1d9e0" rx="12" fill="#ffffff"/>
+<style>
+@keyframes spin {to {transform:rotate(360deg)}}
+@keyframes tilt {from {transform:skewX(-13deg) scaleY(.83)} to {transform:skewX(14deg) scaleY(1.1)}}
+@media (prefers-reduced-motion:no-preference){
+.turn{animation:spin 28s linear infinite}
+.tilt{animation:tilt 6s ease-in-out infinite alternate}
+}
+</style>
+<g clip-path="url(#edge)" fill="none">
+<g transform="translate(595 68) scale(1.44 .78)"><g class="tilt"><g class="turn">
+<path transform="rotate(-14.4)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-135 -42 -58 -110 0 -26 C58 -110 135 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-12.8)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-134 -42 -58 -109 0 -26 C58 -109 134 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-11.200000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-133 -42 -58 -108 0 -26 C58 -108 133 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-9.600000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-132 -42 -58 -107 0 -26 C58 -107 132 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-8.0)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-131 -42 -58 -106 0 -26 C58 -106 131 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-6.4)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-130 -42 -58 -105 0 -26 C58 -105 130 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-4.800000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-129 -42 -58 -104 0 -26 C58 -104 129 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-3.2)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-128 -42 -58 -103 0 -26 C58 -103 128 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(-1.6)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-127 -42 -58 -102 0 -26 C58 -102 127 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(0.0)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-126 -42 -58 -101 0 -26 C58 -101 126 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(1.6)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-125 -42 -58 -100 0 -26 C58 -100 125 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(3.2)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-124 -42 -58 -99 0 -26 C58 -99 124 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(4.800000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-123 -42 -58 -98 0 -26 C58 -98 123 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(6.4)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-122 -42 -58 -97 0 -26 C58 -97 122 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(8.0)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-121 -42 -58 -96 0 -26 C58 -96 121 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(9.600000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-120 -42 -58 -95 0 -26 C58 -95 120 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(11.200000000000001)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-119 -42 -58 -94 0 -26 C58 -94 119 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(12.8)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-118 -42 -58 -93 0 -26 C58 -93 118 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+<path transform="rotate(14.4)" opacity=".82" stroke="url(#wave)" stroke-width=".95" d="M0 32 C-117 -42 -58 -92 0 -26 C58 -92 117 -42 0 32 C-99 85 -26 -57 0 -26 C26 -57 99 85 0 32Z"/>
+</g></g></g></g>
 <g font-family="Arial, sans-serif">
-<text x="34" y="61" fill="#f3fcfa" font-size="36" font-weight="bold">Explore my portfolio</text>
-<text x="36" y="100" fill="#89efd2" font-size="22">Projects, screenshots &amp; live demos</text>
+<text x="34" y="61" fill="#1f2328" font-size="36" font-weight="bold">Explore my portfolio</text>
+<text x="36" y="100" fill="#59636e" font-size="22">Selected projects &amp; live demos</text>
 </g>
-<circle cx="834" cy="68" r="34" fill="#89efd2"/>
-<path d="M822 80l24-24m-23 0h23v23" stroke="#0b191d" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="834" cy="68" r="34" fill="#174ac0"/>
+<path d="M822 80l24-24m-23 0h23v23" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
