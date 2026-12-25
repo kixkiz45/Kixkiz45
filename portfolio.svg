@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 136">
+<title>Explore my portfolio at kixkiz45.github.io</title>
+<defs>
+<linearGradient id="wave"><stop stop-color="#71f5ce" stop-opacity="0"/><stop offset=".45" stop-color="#71f5ce"/><stop offset=".8" stop-color="#f3c478"/><stop offset="1" stop-color="#f3c478" stop-opacity="0"/></linearGradient>
+<clipPath id="edge"><rect width="900" height="136" rx="18"/></clipPath>
+</defs>
+<rect width="900" height="136" rx="18" fill="#0b191d"/>
+<g clip-path="url(#edge)" fill="none" opacity=".78"><path d="M410 180 C600 -170 656 295 850 -50" stroke="url(#wave)"/><path d="M410 184 C600 -156 656 282 850 -46" stroke="url(#wave)"/><path d="M410 188 C600 -142 656 269 850 -42" stroke="url(#wave)"/><path d="M410 192 C600 -128 656 256 850 -38" stroke="url(#wave)"/><path d="M410 196 C600 -114 656 243 850 -34" stroke="url(#wave)"/><path d="M410 200 C600 -100 656 230 850 -30" stroke="url(#wave)"/><path d="M410 204 C600 -86 656 217 850 -26" stroke="url(#wave)"/><path d="M410 208 C600 -72 656 204 850 -22" stroke="url(#wave)"/><path d="M410 212 C600 -58 656 191 850 -18" stroke="url(#wave)"/><path d="M410 216 C600 -44 656 178 850 -14" stroke="url(#wave)"/><path d="M410 220 C600 -30 656 165 850 -10" stroke="url(#wave)"/><path d="M410 224 C600 -16 656 152 850 -6" stroke="url(#wave)"/><path d="M410 228 C600 -2 656 139 850 -2" stroke="url(#wave)"/><path d="M410 232 C600 12 656 126 850 2" stroke="url(#wave)"/><path d="M410 236 C600 26 656 113 850 6" stroke="url(#wave)"/><path d="M410 240 C600 40 656 100 850 10" stroke="url(#wave)"/></g>
+<g font-family="Arial, sans-serif">
+<text x="34" y="61" fill="#f3fcfa" font-size="36" font-weight="bold">Explore my portfolio</text>
+<text x="36" y="100" fill="#89efd2" font-size="22">Projects, screenshots &amp; live demos</text>
+</g>
+<circle cx="834" cy="68" r="34" fill="#89efd2"/>
+<path d="M822 80l24-24m-23 0h23v23" stroke="#0b191d" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

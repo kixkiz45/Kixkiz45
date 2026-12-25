@@ -1,7 +1,5 @@
-## Hi, I’m Kissinger Kissi
+# Hi, I’m Kiss
 
-I’m a software engineer specializing in full-stack development and applied AI. I build web applications, fine-tune large language models (LLMs), and design multi-agent systems.
+I’m a software engineer specializing in **full-stack development** and **applied AI**. I build web applications, fine-tune large language models (LLMs), and design multi-agent systems.
 
-### [Explore my portfolio → kixkiz45.github.io](https://kixkiz45.github.io/)
-
-See my projects, browse screenshots, and try live demos.
+<a href="https://kixkiz45.github.io/"><img src="./portfolio.svg" width="100%" alt="Explore my portfolio — projects and live demos at kixkiz45.github.io"></a>
