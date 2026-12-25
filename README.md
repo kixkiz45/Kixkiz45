@@ -6,6 +6,6 @@ I build web applications, fine-tune large language models (LLMs), and design mul
 [Connect on LinkedIn](https://www.linkedin.com/in/kissingerkissi/)
 
 <a href="https://kixkiz45.github.io/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./harbor-dark.svg">
-  <img src="./harbor-light.svg" width="100%" alt="Explore my portfolio — projects and live demos at kixkiz45.github.io">
+  <source media="(prefers-color-scheme: dark)" srcset="./stack-dark.svg">
+  <img src="./stack-light.svg" width="100%" alt="Explore my portfolio — projects and live demos built with React, TypeScript, Python, Rust, Java, Spring Boot and PostgreSQL">
 </picture></a>
