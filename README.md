@@ -1,6 +1,6 @@
 ## Hi, I’m Kissinger Kissi
 
-I’m a software engineer and creative technologist building full-stack applications, AI tools, and interactive games. My background in psychology shapes how I design software around the way people think and learn.
+I’m a software engineer specializing in full-stack development and applied AI. I build web applications, fine-tune large language models (LLMs), and design multi-agent systems.
 
 ### [Explore my portfolio → kixkiz45.github.io](https://kixkiz45.github.io/)
 
