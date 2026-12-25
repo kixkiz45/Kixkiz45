@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300">
-<title>Explore my portfolio</title>
+<title>Click here to view my portfolio</title>
 <defs>
 <clipPath id="frame"><rect width="1000" height="300" rx="16"/></clipPath>
 <linearGradient id="sky"><stop offset=".61" stop-color="#f6f8fa"/><stop offset=".83" stop-color="#ff9b63"/><stop offset="1" stop-color="#ee6852"/></linearGradient>
@@ -30,9 +30,10 @@
 <path d="M557 47q9 -4 15 2q5 -9 14 -9M590 31q6 -2 10 2q3 -6 10 -6" stroke="#1f2328" stroke-width="2" fill="none"/>
 </g><g font-family="Avenir Next, Segoe UI, system-ui, sans-serif">
 <text x="37" y="34" font-size="15" font-weight="600" letter-spacing="2" fill="#205594">FULL-STACK ENGINEERING  /  APPLIED AI</text>
-<text x="34" y="83" font-size="38" textLength="343" lengthAdjust="spacingAndGlyphs" letter-spacing="-1.5" font-weight="500" fill="#112641">Explore my portfolio</text>
-<path d="M406 79l21-21m-20 0h20v20" stroke="#205594" stroke-width="3" fill="none"/>
-<text x="37" y="116" font-size="20" fill="#324760">Selected projects and live demos</text>
+<rect x="37" y="48" width="467" height="48" rx="9" fill="#ffab70"/>
+<text x="57" y="81" font-size="28" font-weight="600" fill="#182231" textLength="382" lengthAdjust="spacingAndGlyphs">Click here to view my portfolio</text>
+<path d="M457 72h26m-10-10 10 10-10 10" stroke="#182231" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="37" y="122" font-size="20" fill="#324760">Selected projects and live demos</text>
 <path d="M37 136H580" stroke="#cbd6e2" stroke-width="1.5"/>
 <text x="37" y="168" font-weight="600" font-size="19" fill="#112641">Frontend</text><text x="156" y="168" fill="#324760" font-size="19">React, TypeScript, JavaScript</text>
 <text x="37" y="202" font-weight="600" font-size="19" fill="#112641">Backend</text><text x="156" y="202" fill="#324760" font-size="19" textLength="441" lengthAdjust="spacingAndGlyphs">Java, Spring Boot, Python, Rust, Node.js, PostgreSQL</text>
