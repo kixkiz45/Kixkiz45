@@ -5,7 +5,4 @@ I build web applications, fine-tune large language models (LLMs), and design mul
 
 [Connect on LinkedIn](https://www.linkedin.com/in/kissingerkissi/)
 
-<a href="https://kixkiz45.github.io/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./engineering-dark.svg">
-  <img src="./engineering-light.svg" width="100%" alt="Explore my portfolio — projects and live demos built with React, TypeScript, Python, Rust, Java, Spring Boot and PostgreSQL. Applied AI, LLM fine-tuning and multi-agent systems.">
-</picture></a>
+<a href="https://kixkiz45.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./engineering-dark.svg"><img src="./engineering-light.svg" width="100%" alt="Explore my portfolio — projects and live demos built with React, TypeScript, Python, Rust, Java, Spring Boot and PostgreSQL. Applied AI, LLM fine-tuning and multi-agent systems."></picture></a>
