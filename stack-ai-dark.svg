@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 288">
 <title>Explore my portfolio</title>
 <defs>
-<clipPath id="frame"><rect width="900" height="240" rx="16"/></clipPath>
+<clipPath id="frame"><rect width="900" height="288" rx="16"/></clipPath>
 <linearGradient id="sky"><stop offset=".48" stop-color="#161b22"/><stop offset=".73" stop-color="#ff9b63"/><stop offset="1" stop-color="#ee6852"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff8ba"/><stop offset="1" stop-color="#ffb542"/></linearGradient>
 </defs>
@@ -15,8 +15,8 @@
 }
 </style>
 <g clip-path="url(#frame)">
-<rect width="900" height="240" fill="url(#sky)"/>
-<g transform="translate(-24 15) scale(1.036 1.5)"><circle cx="671" cy="85" r="72" transform="translate(0 26.35) scale(1 .69)" fill="url(#sun)"/>
+<rect width="900" height="288" fill="url(#sky)"/>
+<g transform="translate(-24 63) scale(1.036 1.5)"><circle cx="671" cy="85" r="72" transform="translate(0 26.35) scale(1 .69)" fill="url(#sun)"/>
 <path d="M480 122L590 79 620 83 665 99 744 90 826 54 865 57 920 26V155H480" fill="#ac5061" opacity=".48"/>
 <path d="M470 137Q545 87 630 100T800 86L905 66V160H470" fill="#4864a2"/>
 <g class="wave"><path d="M480 153Q571 94 701 111T980 86V163H480" fill="#448ad8"/></g>
@@ -39,4 +39,7 @@
 <rect x="35" y="174" width="75" height="37" rx="11" fill="#24334b"/><text x="72.5" y="200" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">Java</text>
 <rect x="119" y="174" width="148" height="37" rx="11" fill="#24334b"/><text x="193.0" y="200" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">Spring Boot</text>
 <rect x="276" y="174" width="151" height="37" rx="11" fill="#24334b"/><text x="351.5" y="200" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">PostgreSQL</text>
+<rect x="35" y="222" width="123" height="37" rx="11" fill="#24334b"/><text x="96.5" y="248" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">Applied AI</text>
+<rect x="167" y="222" width="173" height="37" rx="11" fill="#24334b"/><text x="253.5" y="248" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">LLM fine-tuning</text>
+<rect x="349" y="222" width="220" height="37" rx="11" fill="#24334b"/><text x="459.0" y="248" text-anchor="middle" font-size="21" font-weight="600" fill="#d7e7ff">Multi-agent systems</text>
 </g></g></svg>
