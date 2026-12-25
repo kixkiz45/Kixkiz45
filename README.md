@@ -8,5 +8,5 @@ I build web applications, fine-tune large language models (LLMs), and design mul
 
 <a href="https://kixkiz45.github.io/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./portfolio-dark.svg">
-  <img src="./portfolio.svg" width="100%" alt="Explore my portfolio — projects and live demos at kixkiz45.github.io">
+  <img src="./portfolio-light.svg" width="100%" alt="Explore my portfolio — projects and live demos at kixkiz45.github.io">
 </picture></a>
